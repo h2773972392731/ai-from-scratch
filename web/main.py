@@ -7,7 +7,7 @@
 # curl http://127.0.0.1:8001/api/photos
 
 # ‌Uvicorn 和 Gunicorn 是两种不同类型的 Python Web 服务器，核心区别在于协议支持：
-# Uvicorn 是 ASGI 服务器，专为异步框架（如 FastAPI、Starlette）设计；
+# Uvicorn  是 ASGI 服务器，专为异步框架（如 FastAPI、Starlette）设计
 # Gunicorn 是 WSGI 服务器，适合同步框架（如 Flask、Django）
 
 from fastapi import FastAPI
