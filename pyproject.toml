@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=66.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-from-scratch"
+version = "0.1.0"
+description = "Python、数据科学与大模型 API 学习示例"
+readme = "README.md"
+requires-python = ">=3.11"
+dynamic = ["dependencies"]
+
+[tool.setuptools]
+packages = ["commonlibs"]
+
+[tool.setuptools.dynamic]
+dependencies = { file = ["requirements.txt"] }
