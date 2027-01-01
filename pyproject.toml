@@ -1,6 +1,4 @@
-[build-system]
-requires = ["setuptools>=66.1"]
-build-backend = "setuptools.build_meta"
+#:tombi schema.strict = false
 
 [project]
 name = "ai-from-scratch"
@@ -9,6 +7,10 @@ description = "Python、数据科学与大模型 API 学习示例"
 readme = "README.md"
 requires-python = ">=3.11"
 dynamic = ["dependencies"]
+
+[build-system]
+requires = ["setuptools>=66.1"]
+build-backend = "setuptools.build_meta"
 
 [tool.setuptools]
 packages = ["commonlibs"]
